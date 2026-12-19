@@ -1,0 +1,14 @@
+# Apartments for Rent in Show Low, AZ: 232 from $1,150
+
+> 232 rentals in Show Low, AZ, from $1,150. Median rent $1,595/month. Photos, beds, size and price, updated daily.
+
+## Highlights
+
+1. How much does it cost to rent in Show Low, AZ? There are 232 apartments in Show Low, AZ for rent today, houses included. The median rent is $1,595 per month; 8 in 10 are between $1,150 and $2,190. Per sq ft: $2.01.
+2. How many rentals are there in Show Low, AZ? 232 active listings as of December 18, 2026, without duplicates.
+3. How much does it cost by number of bedrooms in Show Low, AZ? Studio: $1,150/mo (39); 1 bedroom: $1,595/mo (103); 2 bedrooms: $1,850/mo (64); 3 bedrooms: $2,500/mo (21).
+4. 232 rentals in Show Low, AZ, from $1,150. Median rent $1,595/month. Photos, beds, size and price, updated daily.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/show-low-az](https://www.aptologia.com/us/rent/show-low-az)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
